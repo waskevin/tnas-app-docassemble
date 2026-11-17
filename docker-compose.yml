@@ -1,9 +1,6 @@
 services:
   docassemble:
-    image: 
-jhpyle/docassemble
-:
-1.10.15
+    image: jhpyle/docassemble:1.10.15
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
