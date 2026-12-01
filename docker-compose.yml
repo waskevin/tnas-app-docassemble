@@ -4,3 +4,12 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    ports:
+      - "10590:80"
+      - "10591:443"
+      - "10592:5000"
+    volumes:
+      - dabackup:/usr/share/docassemble/backup
+
+volumes:
+  dabackup:
