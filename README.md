@@ -1,10 +1,10 @@
 # docassemble for TerraMaster TOS
 
-TOS 应用仓库说明：docassemble 的容器化部署与应用中心打包准备。
+docassemble  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
-docassemble 是一个可在自有 NAS 上运行的容器应用。
+docassemble 是一个可在自有 NAS 上运行的访谈问卷与文档自动生成平台，可用来制作可填写表单、收集答案并生成 PDF 或 DOCX 文档。
 
 - 上游项目：https://docassemble.org/
 - Docker 镜像：jhpyle/docassemble:1.10.15
@@ -39,16 +39,18 @@ docker run -d --name docassemble --restart unless-stopped -e TZ=Asia/Shanghai jh
 - 版本：固定版本标签，变更时更新说明。
 - 权限：默认不使用 privileged 和 host network。
 - 许可证：以 docassemble 上游项目许可证为准。
-- 本仓库仅包含 TerraMaster 应用说明与打包准备文件，不代表已提交 TerraMaster 审核。
 
 ## 相关链接
 
 - 上游：https://docassemble.org/
 - 镜像：https://hub.docker.com/r/jhpyle/docassemble
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
-- pp-metadata.json：镜像、版本和架构元数据。
+- app-metadata.json：镜像、版本和架构元数据。
 - docker-compose.yml：基础容器启动示例。
+
+## 仓库文件说明
+
+`README.md` 为用户说明，`docker-compose.yml` 为部署配置，`app-metadata.json` 为应用元数据；其余文件按应用实际目录提供。
